@@ -3,9 +3,10 @@ import { Router } from '@angular/router';
 import { MoviesdataService } from '../services/moviesdata.service';
 
 @Component({
-  selector: 'app-home',
-  templateUrl: './home.component.html',
-  styleUrls: ['./home.component.css'],
+    selector: 'app-home',
+    templateUrl: './home.component.html',
+    styleUrls: ['./home.component.css'],
+    standalone: false
 })
 export class HomeComponent implements OnInit {
   movie: any;

@@ -1,0 +1,35 @@
+<div class="login-container">
+  <img class="film" src="/assets/images/film.png" alt="" />
+  <div class="logo" (click)="goToHome()">Movies Club</div>
+  <div class="disc">
+    Lorem ipsum dolor sit amet consectetur, adipisicing elit. Praesentium
+    voluptatibus recusandae temporibus accusamus hic saepe voluptas voluptatem.
+    Voluptatem mollitia, laborum corporis quas impedit quaerat eveniet
+    obcaecati, quod facilis repellendus tempora dolor minus culpa at atque?
+    Explicabo harum, sequi vel veritatis perferendis iusto. Placeat iure iste
+    possimus expedita nobis, pariatur voluptatum!
+  </div>
+  <div class="login-form">
+    <div class="title">Movies Club</div>
+    <form action="#">
+      <div class="field">
+        <input type="text" required name="username" [(ngModel)]="username"/><label  for="uname">Email Address</label>
+      </div>
+      <div class="field">
+        <input type="password" required name="password" [(ngModel)]="password"/><label for="pword">Password</label>
+      </div>
+      <div class="content">
+        <div class="checkbox">
+          <input type="checkbox" id="remember-me" />
+          <label for="remember-me">Remember me</label>
+        </div>
+        <div class="pass-link">
+          <a href="#">Forgot password?</a>
+        </div>
+      </div>
+      <div class="error">{{ errorMsg }}</div>
+      <button *ngIf="username!= '' && password!= ''"  (click)="login()" id="submit" >Login</button>
+      <div class="signup-link" (click)="goToSignup()" >Not a member? <a href="#">Signup now</a></div>
+    </form>
+  </div>
+</div>
